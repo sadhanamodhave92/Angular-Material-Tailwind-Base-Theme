@@ -1,23 +1,59 @@
-🧠 **Project Title: Angular Material Tailwind Base Theme**
+# AngularBaseTheme
 
-**Description:**
-A foundational Angular project built using Angular Material and Tailwind CSS, designed to explore and learn key Angular concepts including component architecture, data binding, routing, state management, and responsive UI design.
+This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.4.
 
-This project serves as a learning base for building modern, scalable web applications with a clean and customizable UI theme powered by Angular Material’s components and Tailwind’s utility-first styling.
+## Development server
 
-**Key Highlights:**
+To start a local development server, run:
 
-⚙️ Integrated Angular Material and Tailwind CSS for consistent, responsive design
+```bash
+ng serve
+```
 
-🧩 Demonstrates Angular fundamentals — Components, Modules, Services, Routing, and Lifecycle Hooks
+Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
 
-🔄 Includes examples of data binding, event handling, and dependency injection
+## Code scaffolding
 
-🎨 Custom theming setup combining Material palettes with Tailwind utilities
+Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
 
-📱 Mobile-first responsive layout
+```bash
+ng generate component component-name
+```
 
-🧠 Acts as a starter template for future Angular projects
+For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
 
-**Purpose:**
-To strengthen understanding of Angular core concepts while experimenting with UI frameworks and styling systems in a real-world setup.
+```bash
+ng generate --help
+```
+
+## Building
+
+To build the project run:
+
+```bash
+ng build
+```
+
+This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+
+## Running unit tests
+
+To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+
+```bash
+ng test
+```
+
+## Running end-to-end tests
+
+For end-to-end (e2e) testing, run:
+
+```bash
+ng e2e
+```
+
+Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+
+## Additional Resources
+
+For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
